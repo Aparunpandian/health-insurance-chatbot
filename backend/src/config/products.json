@@ -1,0 +1,107 @@
+{
+  "products": [
+    {
+      "id": "basic",
+      "name": "Basic Cover",
+      "tier": 1,
+      "basePrice": 80,
+      "description": "Essential health coverage for young, healthy individuals with minimal health needs.",
+      "features": [
+        "Emergency hospital coverage",
+        "Basic GP visits (up to 10 per year)",
+        "Prescription subsidies (PBS)",
+        "Ambulance services",
+        "24/7 health advice hotline"
+      ],
+      "targetAudience": [
+        "young_adults",
+        "low_budget",
+        "basic_health_needs",
+        "singles"
+      ],
+      "coverageLimit": 100000,
+      "excessAmount": 750
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze Cover",
+      "tier": 2,
+      "basePrice": 120,
+      "description": "Comprehensive coverage for individuals and couples without dependents.",
+      "features": [
+        "Hospital coverage up to $250,000",
+        "Specialist consultations (unlimited)",
+        "Basic dental (check-ups and cleaning)",
+        "Optical (basic eye tests)",
+        "Physiotherapy (up to 10 sessions)",
+        "Emergency ambulance",
+        "Mental health support (10 sessions)"
+      ],
+      "targetAudience": [
+        "singles",
+        "couples_no_kids",
+        "medium_budget",
+        "adults_30_plus"
+      ],
+      "coverageLimit": 250000,
+      "excessAmount": 500
+    },
+    {
+      "id": "silver",
+      "name": "Silver Cover",
+      "tier": 3,
+      "basePrice": 180,
+      "description": "Enhanced protection for families and those with moderate health needs.",
+      "features": [
+        "Hospital coverage up to $500,000",
+        "Dental and optical included",
+        "Physiotherapy and chiropractic (unlimited)",
+        "Pregnancy and maternity care",
+        "Pediatric care for children",
+        "Mental health support (20 sessions)",
+        "Alternative therapies (acupuncture, massage)",
+        "Overseas emergency coverage",
+        "Private hospital room"
+      ],
+      "targetAudience": [
+        "families",
+        "couples_with_kids",
+        "medium_to_high_budget",
+        "moderate_health_needs"
+      ],
+      "coverageLimit": 500000,
+      "excessAmount": 250
+    },
+    {
+      "id": "gold",
+      "name": "Gold Cover",
+      "tier": 4,
+      "basePrice": 280,
+      "description": "Premium comprehensive coverage with no exclusions and maximum benefits.",
+      "features": [
+        "Unlimited hospital coverage",
+        "Comprehensive dental (including major work)",
+        "Full optical coverage (designer frames)",
+        "Unlimited allied health services",
+        "IVF and fertility treatments",
+        "Cosmetic surgery (medically necessary)",
+        "Mental health support (unlimited)",
+        "Home nursing care",
+        "International coverage",
+        "Private hospital suite",
+        "No waiting periods for existing conditions",
+        "Preventive health programs",
+        "Annual health assessments"
+      ],
+      "targetAudience": [
+        "high_income",
+        "premium_health_needs",
+        "seniors",
+        "families_with_special_needs",
+        "high_budget"
+      ],
+      "coverageLimit": "unlimited",
+      "excessAmount": 0
+    }
+  ]
+}
